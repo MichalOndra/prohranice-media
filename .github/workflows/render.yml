@@ -5,6 +5,7 @@ on:
     paths:
       - 'prispevky/**'
       - 'sablona/**'
+      - 'vlastni/**'
       - '.github/workflows/render.yml'
   workflow_dispatch:
 
